@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sobre</title>
-<meta name="claude:search" content="Página institucional de uma corretora de imóveis em São Paulo, com propósito, missão, visão, valores e o escopo de atuação em compra e venda. Visual elegante em areia, grafite e laranja queimado, com títulos serifados.">
+<meta name="claude:search" content="Página institucional de uma corretora de imóveis em São Paulo, que abre com uma apresentação pessoal e foto, e mostra propósito, missão, visão, valores e o escopo de atuação em compra e venda. Visual elegante em areia, grafite e laranja queimado, com títulos serifados.">
 <link rel="icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -53,19 +53,35 @@ img{max-width:100%;display:block}
 </header>
 
 <style>
-.sh{background:var(--sand)}
-.sh .in{padding-top:clamp(44px,7vw,96px);padding-bottom:clamp(44px,7vw,96px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(28px,5vw,72px);align-items:end}
+.sh{background:var(--off)}
+.sh .in{padding-top:clamp(40px,6vw,88px);padding-bottom:clamp(40px,6vw,88px);display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,72px);align-items:center}
+.sh .ey{font-weight:600;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--orD);margin:0 0 16px}
 .sh h1{font-size:clamp(40px,5.6vw,64px);font-weight:500}
-.sh p{font-size:18px;color:var(--mut);margin:18px 0 0;max-width:44ch}
-.sh .id{border-left:2px solid var(--or);padding-left:20px;font-size:15px;line-height:1.8}
-.sh .id b{display:block;font:500 28px/1.2 "Cormorant Garamond",serif}
-@media(max-width:820px){.sh .in{grid-template-columns:1fr}}
-.pv{padding-top:clamp(48px,7vw,96px);padding-bottom:clamp(48px,7vw,96px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
-.pv article{border-top:2px solid var(--or);padding-top:18px}
-.pv small{font-weight:600;font-size:13px;color:var(--orD)}
-.pv h2{font-size:clamp(26px,2.8vw,32px);font-weight:500;margin:8px 0 10px}
-.pv p{margin:0;color:var(--mut)}
-@media(max-width:820px){.pv{grid-template-columns:1fr}}
+.sh p.tx{font-size:18px;color:var(--mut);margin:20px 0 30px;max-width:44ch}
+.sh figure{margin:0}
+.sh figure img{width:100%;aspect-ratio:900/985;object-fit:cover;box-shadow:0 30px 60px -34px #6b3d1f66}
+@media(max-width:820px){.sh .in{grid-template-columns:1fr}.sh figure{max-width:460px}}
+</style>
+<section class="sh">
+  <div class="in">
+    <div>
+      <p class="ey">Prazer, sou Natália Branco</p>
+      <h1>Conectando pessoas a novas possibilidades.</h1>
+      <p class="tx">Acredito que cada imóvel representa uma nova etapa de vida. Meu compromisso é tornar sua experiência de compra ou venda mais segura, transparente e personalizada.</p>
+      <a class="btn or" href="contato.html">Vamos conversar</a>
+    </div>
+    <figure><img src="natalia.jpg" alt="Natália Branco, corretora de imóveis, sorrindo, sentada em uma sala" width="900" height="985"></figure>
+  </div>
+</section>
+<style>
+.pv{background:#efe5da}
+.pv .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding-top:clamp(28px,4vw,44px);padding-bottom:clamp(28px,4vw,44px)}
+.pv article{padding:4px clamp(16px,3vw,40px)}
+.pv article:first-child{padding-left:0}
+.pv article+article{border-left:1px solid var(--taupe)}
+.pv h2{font-size:clamp(26px,2.6vw,32px);font-weight:500;margin:0 0 8px}
+.pv p{margin:0;color:var(--mut);font-size:15px;max-width:34ch}
+@media(max-width:760px){.pv .in{grid-template-columns:1fr;gap:20px}.pv article{padding:0}.pv article+article{border-left:0;border-top:1px solid var(--taupe);padding-top:20px}}
 .vl{background:var(--gr);color:var(--off)}
 .vl .in{padding-top:clamp(44px,6vw,80px);padding-bottom:clamp(44px,6vw,80px)}
 .vl h2{font-size:clamp(30px,3.8vw,44px);font-weight:500;margin-bottom:24px}
@@ -80,19 +96,12 @@ img{max-width:100%;display:block}
 @media(max-width:820px){.sc{grid-template-columns:1fr}}
 @media(max-width:480px){.sc dl{grid-template-columns:1fr}.sc dt{border-bottom:0;padding-bottom:0}}
 </style>
-<section class="sh">
+<section class="pv">
   <div class="in">
-    <div>
-      <h1>Conectar pessoas a oportunidades que fazem sentido.</h1>
-      <p>Consultoria imobiliária personalizada em São Paulo, com atendimento de excelência para todos os padrões de imóveis.</p>
-    </div>
-    <div class="id"><b>Natália Medeiros Branco</b>Corretora de Imóveis<br>CRECI-SP 340099<br>São Paulo, SP</div>
+    <article><h2>Propósito</h2><p>Aproximar pessoas do imóvel ideal, respeitando suas histórias, sonhos e conquistas.</p></article>
+    <article><h2>Missão</h2><p>Oferecer uma assessoria imobiliária segura, transparente e personalizada, com foco nas reais necessidades de cada cliente.</p></article>
+    <article><h2>Visão</h2><p>Ser referência em atendimento, confiança e resultados no mercado imobiliário.</p></article>
   </div>
-</section>
-<section class="in pv">
-  <article><small>Propósito</small><h2>Projetos de vida e patrimônio</h2><p>Conectar pessoas a oportunidades imobiliárias alinhadas aos seus projetos de vida e objetivos patrimoniais.</p></article>
-  <article><small>Missão</small><h2>Uma experiência segura</h2><p>Intermediar negócios imobiliários com excelência, transparência e inteligência comercial, de forma personalizada.</p></article>
-  <article><small>Visão</small><h2>Referência em São Paulo</h2><p>Ser reconhecida pelo atendimento, pelo marketing e pela eficiência comercial.</p></article>
 </section>
 <section class="vl">
   <div class="in">
@@ -104,7 +113,7 @@ img{max-width:100%;display:block}
   <h2>Como atuamos</h2>
   <dl>
     <dt>Negócios</dt><dd>Compra e venda de imóveis.</dd>
-    <dt>Imóveis</dt><dd>Prontos para morar, lançamentos e carteira de parceiros.</dd>
+    <dt>Imóveis</dt><dd>Prontos e lançamentos.</dd>
     <dt>Padrões</dt><dd>Todos os padrões de imóveis.</dd>
     <dt>Região</dt><dd>Bairros estratégicos de São Paulo.</dd>
   </dl>
