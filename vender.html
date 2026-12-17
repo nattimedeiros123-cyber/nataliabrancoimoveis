@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quero vender meu imóvel</title>
+<meta name="claude:search" content="Página de captação de um site de corretora de imóveis em São Paulo. O proprietário preenche um formulário com os dados do imóvel e envia pelo WhatsApp para pedir uma avaliação, e vê as etapas do processo de venda. Visual elegante em off-white, areia e laranja queimado, com títulos serifados.">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--off:#F7F4EF;--sand:#E5D8C8;--taupe:#B6A596;--or:#C46D35;--orD:#A9561F;--gr:#292725;--mut:#625a53;--head:#EAD6C8}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--off);color:var(--gr);font:16px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;margin:0}
+a{color:inherit}
+img{max-width:100%;display:block}
+:focus-visible{outline:2px solid var(--or);outline-offset:3px}
+.in{max-width:1200px;margin:0 auto;padding-left:max(16px,5vw);padding-right:max(16px,5vw)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;font-weight:600;font-size:15px;text-decoration:none;border:1.5px solid var(--gr);background:var(--gr);color:var(--off)}
+.btn.or{background:var(--or);border-color:var(--or);color:#fff}
+.btn.ln{background:transparent;color:var(--gr)}
+.btn:hover{filter:brightness(1.08)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hd{background:var(--head);border-bottom:1px solid #d9c3b2;position:sticky;top:0;z-index:5}
+.hd .in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:84px}
+.hd .logo img{height:64px;width:auto}
+.nav{display:flex;align-items:center;gap:26px;font-size:14px;font-weight:500}
+.nav a{text-decoration:none}
+.nav a:not(.btn):hover,.nav a[aria-current]{color:var(--orD)}
+.nav .btn{min-height:42px;padding:0 18px}
+.mt{display:none;background:none;border:1.5px solid var(--gr);min-height:44px;padding:0 14px;font:600 14px Montserrat,sans-serif;color:var(--gr)}
+@media(max-width:960px){.mt{display:block}.nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--head);flex-direction:column;align-items:stretch;gap:0;padding:8px max(16px,5vw) 18px;border-bottom:1px solid #d9c3b2}.nav.op{display:flex}.nav a{padding:12px 0;border-bottom:1px solid #dcc7b7}.nav .btn{margin-top:12px;border:0}.hd .logo img{height:52px}}
+</style>
+<header class="hd">
+  <div class="in">
+    <a class="logo" href="index.html" aria-label="Natália Branco, Corretora de Imóveis, CRECI-SP 340099 — início"><img src="logo-h.png" alt="Natália Branco — Corretora de Imóveis — CRECI-SP 340099" width="510" height="190"></a>
+    <button class="mt" id="mt" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav">
+      <a href="index.html">Início</a>
+      <a href="imoveis.html">Imóveis à venda</a>
+      <a href="vender.html" aria-current="page">Quero vender</a>
+      <a href="sobre.html">Sobre</a>
+      <a class="btn or" href="contato.html">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.vh{background:var(--sand)}
+.vh .in{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:start;padding-top:clamp(40px,6vw,84px);padding-bottom:clamp(40px,6vw,84px)}
+.vh h1{font-size:clamp(40px,5.4vw,62px);font-weight:500}
+.vh .lead{font-size:18px;color:var(--mut);margin:18px 0 26px;max-width:34ch}
+.chk{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.chk li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;font-size:15px}
+.chk li::before{content:"";width:10px;height:10px;margin-top:7px;background:var(--or)}
+form{background:var(--off);padding:clamp(22px,3.5vw,40px);box-shadow:0 30px 60px -36px #6b3d1f55}
+form h2{font-size:30px;font-weight:500;margin-bottom:4px}
+form .hint{color:var(--mut);font-size:14px;margin:0 0 20px}
+.fg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.fg .w{grid-column:1/-1}
+label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600}
+input,select,textarea{font:16px Montserrat,sans-serif;color:var(--gr);background:#fff;border:1px solid #cdbfb1;height:48px;padding:0 12px;width:100%}
+textarea{height:auto;min-height:90px;padding:10px 12px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--or);outline:2px solid #c46d3533}
+.err{border-color:#b3261e;background:#fdf3f2}
+.send{margin-top:20px;width:100%;min-height:54px;font-size:16px}
+.note{font-size:13px;color:var(--mut);margin:12px 0 0}
+.msg{display:none;margin-top:12px;font-size:14px;font-weight:600;color:#b3261e}
+@media(max-width:860px){.vh .in{grid-template-columns:1fr}}
+@media(max-width:480px){.fg{grid-template-columns:1fr}}
+</style>
+<section class="vh">
+  <div class="in">
+    <div>
+      <h1>Venda seu imóvel com estratégia e segurança.</h1>
+      <p class="lead">Preencha os dados ao lado e receba uma avaliação do valor de mercado, sem compromisso.</p>
+      <ul class="chk">
+        <li>Avaliação com base no mercado da região</li>
+        <li>Fotos e vídeo profissionais do imóvel</li>
+        <li>Divulgação direcionada a compradores com perfil</li>
+        <li>Acompanhamento de visitas, propostas e documentação</li>
+      </ul>
+    </div>
+    <form id="f" novalidate>
+      <h2>Solicitar avaliação</h2>
+      <p class="hint">Campos com * são obrigatórios.</p>
+      <div class="fg">
+        <label class="w">Seu nome *<input id="nome" name="nome" autocomplete="name" required></label>
+        <label>WhatsApp *<input id="fone" name="fone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(11) 90000-0000" required></label>
+        <label>Tipo de imóvel *<select id="tipo" name="tipo" required><option value="">Selecione</option><option>Apartamento</option><option>Casa</option><option>Sobrado</option><option>Studio</option><option>Cobertura</option><option>Terreno</option><option>Comercial</option></select></label>
+        <label>Bairro *<select id="bairro" name="bairro" required><option value="">Selecione</option><option>Aclimação</option><option>Água Branca</option><option>Água Fria</option><option>Água Rasa</option><option>Alto da Boa Vista</option><option>Alto da Lapa</option><option>Alto da Mooca</option><option>Alto de Pinheiros</option><option>Anhanguera</option><option>Aricanduva</option><option>Artur Alvim</option><option>Barra Funda</option><option>Bela Vista</option><option>Belém</option><option>Bom Retiro</option><option>Bosque da Saúde</option><option>Brás</option><option>Brasilândia</option><option>Brooklin</option><option>Butantã</option><option>Cachoeirinha</option><option>Cambuci</option><option>Campo Belo</option><option>Campo Grande</option><option>Campo Limpo</option><option>Campos Elíseos</option><option>Cangaíba</option><option>Capão Redondo</option><option>Carrão</option><option>Casa Verde</option><option>Chácara Klabin</option><option>Chácara Santo Antônio</option><option>Cidade Ademar</option><option>Cidade Dutra</option><option>Cidade Jardim</option><option>Cidade Líder</option><option>Cidade Monções</option><option>Cidade Tiradentes</option><option>Consolação</option><option>Cursino</option><option>Ermelino Matarazzo</option><option>Freguesia do Ó</option><option>Grajaú</option><option>Granja Julieta</option><option>Guaianases</option><option>Higienópolis</option><option>Iguatemi</option><option>Indianópolis</option><option>Interlagos</option><option>Ipiranga</option><option>Itaim Bibi</option><option>Itaim Paulista</option><option>Itaquera</option><option>Jabaquara</option><option>Jaçanã</option><option>Jaguara</option><option>Jaguaré</option><option>Jaraguá</option><option>Jardim América</option><option>Jardim Anália Franco</option><option>Jardim Ângela</option><option>Jardim Europa</option><option>Jardim Helena</option><option>Jardim Marajoara</option><option>Jardim Paulista</option><option>Jardim Paulistano</option><option>Jardim Prudência</option><option>Jardim São Luís</option><option>José Bonifácio</option><option>Lajeado</option><option>Lapa</option><option>Lauzane Paulista</option><option>Liberdade</option><option>Limão</option><option>Mandaqui</option><option>Marsilac</option><option>Mirandópolis</option><option>Moema</option><option>Mooca</option><option>Morumbi</option><option>Panamby</option><option>Parada Inglesa</option><option>Paraíso</option><option>Parelheiros</option><option>Pari</option><option>Parque da Mooca</option><option>Parque do Carmo</option><option>Pedreira</option><option>Penha</option><option>Perdizes</option><option>Perus</option><option>Pinheiros</option><option>Pirituba</option><option>Planalto Paulista</option><option>Pompeia</option><option>Ponte Rasa</option><option>Raposo Tavares</option><option>Real Parque</option><option>República</option><option>Rio Pequeno</option><option>Sacomã</option><option>Santa Cecília</option><option>Santa Teresinha</option><option>Santana</option><option>Santo Amaro</option><option>São Domingos</option><option>São Lucas</option><option>São Mateus</option><option>São Miguel</option><option>São Rafael</option><option>Sapopemba</option><option>Saúde</option><option>Sé</option><option>Socorro</option><option>Sumaré</option><option>Sumarezinho</option><option>Tatuapé</option><option>Tremembé</option><option>Tucuruvi</option><option>Vila Andrade</option><option>Vila Clementino</option><option>Vila Curuçá</option><option>Vila Formosa</option><option>Vila Gomes Cardim</option><option>Vila Guilherme</option><option>Vila Gumercindo</option><option>Vila Jacuí</option><option>Vila Leopoldina</option><option>Vila Madalena</option><option>Vila Maria</option><option>Vila Mariana</option><option>Vila Mascote</option><option>Vila Matilde</option><option>Vila Medeiros</option><option>Vila Monumento</option><option>Vila Nova Conceição</option><option>Vila Olímpia</option><option>Vila Prudente</option><option>Vila Romana</option><option>Vila Sônia</option><option value="outro">Outro bairro</option></select></label>
+        <label class="w" id="outroL" hidden>Qual bairro? *<input id="outro" name="outro"></label>
+        <label>Metragem (m²)<input id="m2" name="m2" inputmode="numeric"></label>
+        <label>Quartos<select id="dorms" name="dorms"><option value="">—</option><option>1</option><option>2</option><option>3</option><option>4 ou mais</option></select></label>
+        <label>Vagas<select id="vagas" name="vagas"><option value="">—</option><option>Nenhuma</option><option>1</option><option>2</option><option>3 ou mais</option></select></label>
+        <label class="w">Valor pretendido (R$)<input id="valor" name="valor" inputmode="numeric" placeholder="Se já tiver uma ideia"></label>
+        <label class="w">Algo mais que devemos saber?<textarea id="obs" name="obs" placeholder="Ex.: imóvel quitado, alugado, prazo para vender"></textarea></label>
+      </div>
+      <a class="btn or send" id="send" href="https://wa.me/5511914361110" target="_blank" rel="noopener">Enviar pelo WhatsApp</a>
+      <p class="msg" id="msg" role="alert">Preencha os campos obrigatórios destacados.</p>
+      <p class="note">Ao enviar, o WhatsApp abre com seus dados prontos. É só confirmar o envio. Atendimento pelo (11) 91436-1110.</p>
+    </form>
+  </div>
+</section>
+
+<style>
+.st{padding-top:clamp(48px,7vw,96px);padding-bottom:clamp(48px,7vw,96px)}
+.st h2{font-size:clamp(32px,4vw,48px);font-weight:500;max-width:20ch}
+.st ol{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2.5vw,32px);counter-reset:s}
+.st li{counter-increment:s;border-top:2px solid var(--or);padding-top:16px}
+.st li::before{content:counter(s);display:block;font:500 40px/1 "Cormorant Garamond",serif;color:var(--or);margin-bottom:10px}
+.st b{display:block;font-size:17px;margin-bottom:6px}
+.st span{color:var(--mut);font-size:15px}
+@media(max-width:860px){.st ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.st ol{grid-template-columns:1fr}}
+</style>
+<section class="in st">
+  <h2>Como funciona a venda</h2>
+  <ol>
+    <li><b>Conversa e avaliação</b><span>Objetivo, prazo e valor de mercado definidos com clareza.</span></li>
+    <li><b>Apresentação profissional</b><span>Fotos, vídeo e descrição que valorizam o que o imóvel tem de melhor.</span></li>
+    <li><b>Divulgação estratégica</b><span>Anúncios e redes sociais direcionados a compradores com perfil.</span></li>
+    <li><b>Acompanhamento até a escritura</b><span>Visitas, propostas e negociação com transparência em cada etapa.</span></li>
+  </ol>
+</section>
+
+<style>
+.cl{background:var(--or);color:#fff}
+.cl .in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px;padding-top:clamp(40px,5vw,64px);padding-bottom:clamp(40px,5vw,64px)}
+.cl h2{font-size:clamp(30px,4vw,46px);font-weight:500;max-width:20ch}
+.cl .btn{background:#fff;border-color:#fff;color:var(--gr)}
+footer{background:var(--gr);color:#d9d1c8;font-size:14px}
+footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;padding-top:36px;padding-bottom:36px}
+footer b{color:var(--off);font-size:16px}
+footer em{font:italic 500 20px "Cormorant Garamond",serif;color:#e39a68}
+</style>
+<section class="cl">
+  <div class="in">
+    <h2>Pronto para o próximo passo?</h2>
+    <a class="btn" href="contato.html">Entrar em contato</a>
+  </div>
+</section>
+<footer>
+  <div class="in">
+    <div><b>Natália Medeiros Branco</b><br>Corretora de Imóveis · CRECI-SP 340099<br>São Paulo, SP</div>
+    <em>Conectando pessoas a novas possibilidades.</em>
+  </div>
+</footer>
+
+<script>
+{
+const f=document.getElementById('f'),a=document.getElementById('send'),msg=document.getElementById('msg');
+const g=id=>document.getElementById(id).value.trim();
+const req=()=>['nome','fone','tipo','bairro'].concat(g('bairro')==='outro'?['outro']:[]);
+const bairro=()=>g('bairro')==='outro'?g('outro'):g('bairro');
+const bs=document.getElementById('bairro'),oL=document.getElementById('outroL');
+bs.addEventListener('change',()=>{oL.hidden=bs.value!=='outro';if(!oL.hidden)document.getElementById('outro').focus()});
+const build=()=>{const L=['Olá! Quero uma avaliação para vender meu imóvel.','','Nome: '+g('nome'),'WhatsApp: '+g('fone'),'Tipo: '+g('tipo'),'Bairro: '+bairro()];
+ [['m2','Metragem',' m²'],['dorms','Quartos',''],['vagas','Vagas',''],['valor','Valor pretendido: R$ ',''],['obs','Observações','']].forEach(([k,l,s])=>{const v=g(k);if(v)L.push((l.endsWith(' ')?l:l+': ')+v+s)});
+ a.href='https://wa.me/5511914361110?text='+encodeURIComponent(L.join('\n'))};
+f.addEventListener('input',e=>{e.target.classList.remove('err');build()});
+f.addEventListener('change',build);
+f.addEventListener('submit',e=>e.preventDefault());
+a.addEventListener('click',e=>{const R=req(),bad=R.filter(k=>!g(k));R.forEach(k=>document.getElementById(k).classList.toggle('err',!g(k)));
+ if(bad.length){e.preventDefault();msg.style.display='block';document.getElementById(bad[0]).focus();return}msg.style.display='none';build()});
+build();
+const b=document.getElementById('mt'),n=document.getElementById('nav');
+b.addEventListener('click',()=>{const o=n.classList.toggle('op');b.setAttribute('aria-expanded',o)});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

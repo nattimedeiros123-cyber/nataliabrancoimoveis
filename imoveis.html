@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Imóveis à venda</title>
+<meta name="claude:search" content="Vitrine de imóveis à venda de um site de corretora em São Paulo, com filtros por bairro, tipo, quartos e valor, e cartões com foto, metragem e preço. Quem não encontra o imóvel deixa sua busca num formulário enviado pelo WhatsApp. Visual elegante em off-white, areia e laranja queimado.">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--off:#F7F4EF;--sand:#E5D8C8;--taupe:#B6A596;--or:#C46D35;--orD:#A9561F;--gr:#292725;--mut:#625a53;--head:#EAD6C8}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--off);color:var(--gr);font:16px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;margin:0}
+a{color:inherit}
+img{max-width:100%;display:block}
+:focus-visible{outline:2px solid var(--or);outline-offset:3px}
+.in{max-width:1200px;margin:0 auto;padding-left:max(16px,5vw);padding-right:max(16px,5vw)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;font-weight:600;font-size:15px;text-decoration:none;border:1.5px solid var(--gr);background:var(--gr);color:var(--off)}
+.btn.or{background:var(--or);border-color:var(--or);color:#fff}
+.btn.ln{background:transparent;color:var(--gr)}
+.btn:hover{filter:brightness(1.08)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hd{background:var(--head);border-bottom:1px solid #d9c3b2;position:sticky;top:0;z-index:5}
+.hd .in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:84px}
+.hd .logo img{height:64px;width:auto}
+.nav{display:flex;align-items:center;gap:26px;font-size:14px;font-weight:500}
+.nav a{text-decoration:none}
+.nav a:not(.btn):hover,.nav a[aria-current]{color:var(--orD)}
+.nav .btn{min-height:42px;padding:0 18px}
+.mt{display:none;background:none;border:1.5px solid var(--gr);min-height:44px;padding:0 14px;font:600 14px Montserrat,sans-serif;color:var(--gr)}
+@media(max-width:960px){.mt{display:block}.nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--head);flex-direction:column;align-items:stretch;gap:0;padding:8px max(16px,5vw) 18px;border-bottom:1px solid #d9c3b2}.nav.op{display:flex}.nav a{padding:12px 0;border-bottom:1px solid #dcc7b7}.nav .btn{margin-top:12px;border:0}.hd .logo img{height:52px}}
+</style>
+<header class="hd">
+  <div class="in">
+    <a class="logo" href="index.html" aria-label="Natália Branco, Corretora de Imóveis, CRECI-SP 340099 — início"><img src="logo-h.png" alt="Natália Branco — Corretora de Imóveis — CRECI-SP 340099" width="510" height="190"></a>
+    <button class="mt" id="mt" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav">
+      <a href="index.html">Início</a>
+      <a href="imoveis.html" aria-current="page">Imóveis à venda</a>
+      <a href="vender.html">Quero vender</a>
+      <a href="sobre.html">Sobre</a>
+      <a class="btn or" href="contato.html">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.ih{padding-top:clamp(36px,5vw,64px);padding-bottom:20px}
+.ih h1{font-size:clamp(40px,5.4vw,60px);font-weight:500}
+.ih p{color:var(--mut);font-size:18px;margin:14px 0 0;max-width:46ch}
+.flt{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:28px}
+.flt label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600}
+select,input,textarea{font:16px Montserrat,sans-serif;color:var(--gr);background:#fff;border:1px solid #cdbfb1;height:48px;padding:0 12px;width:100%}
+textarea{height:auto;min-height:80px;padding:10px 12px}
+select:focus,input:focus,textarea:focus{border-color:var(--or);outline:2px solid #c46d3533}
+@media(max-width:760px){.flt{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:clamp(16px,2.5vw,28px);padding-top:20px;padding-bottom:clamp(40px,6vw,80px)}
+.card{background:#fff;display:flex;flex-direction:column}
+.card .ph{aspect-ratio:4/3;background:var(--sand);overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover}
+.card .bd{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card small{color:var(--orD);font-weight:600;font-size:13px}
+.card h3{font-size:26px;font-weight:500}
+.card .sp{color:var(--mut);font-size:14px}
+.card .pr{font-weight:700;font-size:20px;margin-top:auto;padding-top:8px}
+.card .btn{margin-top:10px;min-height:44px}
+.cnt{color:var(--mut);font-size:14px;margin-top:18px}
+.none{grid-column:1/-1;border:1.5px dashed var(--taupe);padding:clamp(28px,5vw,48px);text-align:center;color:var(--mut)}
+.none strong{display:block;font:500 30px "Cormorant Garamond",serif;color:var(--gr);margin-bottom:6px}
+</style>
+<section class="in ih">
+  <h1>Imóveis à venda</h1>
+  <p>Opções selecionadas em São Paulo. Não encontrou o que procura? Deixe sua busca logo abaixo.</p>
+  <div class="flt" id="flt" hidden>
+    <label>Bairro<select id="fb"><option value="">Todos</option></select></label>
+    <label>Tipo<select id="ft"><option value="">Todos</option></select></label>
+    <label>Quartos<select id="fq"><option value="">Qualquer</option><option value="1">1 ou mais</option><option value="2">2 ou mais</option><option value="3">3 ou mais</option><option value="4">4 ou mais</option></select></label>
+    <label>Valor até<select id="fv"><option value="">Qualquer</option><option>400000</option><option>600000</option><option>800000</option><option>1000000</option><option>1500000</option><option>2500000</option></select></label>
+  </div>
+  <p class="cnt" id="cnt"></p>
+</section>
+<section class="in grid" id="grid"><div class="none"><strong>Carregando imóveis…</strong></div></section>
+
+<style>
+.bus{background:var(--sand)}
+.bus .in{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);align-items:start;padding-top:clamp(48px,7vw,96px);padding-bottom:clamp(48px,7vw,96px)}
+.bus h2{font-size:clamp(32px,4vw,48px);font-weight:500}
+.bus .lead{color:var(--mut);margin:16px 0 0;max-width:36ch;font-size:17px}
+form{background:var(--off);padding:clamp(22px,3.5vw,40px)}
+.fg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.fg .w{grid-column:1/-1}
+form label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600}
+.err{border-color:#b3261e;background:#fdf3f2}
+.send{margin-top:20px;width:100%;min-height:54px;font-size:16px}
+.note{font-size:13px;color:var(--mut);margin:12px 0 0}
+.msg{display:none;margin-top:12px;font-size:14px;font-weight:600;color:#b3261e}
+@media(max-width:860px){.bus .in{grid-template-columns:1fr}}
+@media(max-width:480px){.fg{grid-template-columns:1fr}}
+</style>
+<section class="bus" id="busca">
+  <div class="in">
+    <div>
+      <h2>Conte o que você procura</h2>
+      <p class="lead">Receba as oportunidades que combinam com o seu orçamento, bairro e objetivo, inclusive imóveis que ainda não estão anunciados.</p>
+    </div>
+    <form id="f" novalidate>
+      <div class="fg">
+        <label class="w">Seu nome *<input id="nome" name="nome" autocomplete="name"></label>
+        <label>WhatsApp *<input id="fone" name="fone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(11) 90000-0000"></label>
+        <label>Objetivo<select id="obj" name="obj"><option value="">Selecione</option><option>Morar</option><option>Investir</option></select></label>
+        <label>Tipo de imóvel<select id="tipo" name="tipo"><option value="">Qualquer</option><option>Apartamento</option><option>Casa</option><option>Sobrado</option><option>Studio</option><option>Cobertura</option><option>Terreno</option><option>Comercial</option></select></label>
+        <label>Bairro de preferência<select id="bairro" name="bairro"><option value="">Qualquer</option><option>Aclimação</option><option>Água Branca</option><option>Água Fria</option><option>Água Rasa</option><option>Alto da Boa Vista</option><option>Alto da Lapa</option><option>Alto da Mooca</option><option>Alto de Pinheiros</option><option>Anhanguera</option><option>Aricanduva</option><option>Artur Alvim</option><option>Barra Funda</option><option>Bela Vista</option><option>Belém</option><option>Bom Retiro</option><option>Bosque da Saúde</option><option>Brás</option><option>Brasilândia</option><option>Brooklin</option><option>Butantã</option><option>Cachoeirinha</option><option>Cambuci</option><option>Campo Belo</option><option>Campo Grande</option><option>Campo Limpo</option><option>Campos Elíseos</option><option>Cangaíba</option><option>Capão Redondo</option><option>Carrão</option><option>Casa Verde</option><option>Chácara Klabin</option><option>Chácara Santo Antônio</option><option>Cidade Ademar</option><option>Cidade Dutra</option><option>Cidade Jardim</option><option>Cidade Líder</option><option>Cidade Monções</option><option>Cidade Tiradentes</option><option>Consolação</option><option>Cursino</option><option>Ermelino Matarazzo</option><option>Freguesia do Ó</option><option>Grajaú</option><option>Granja Julieta</option><option>Guaianases</option><option>Higienópolis</option><option>Iguatemi</option><option>Indianópolis</option><option>Interlagos</option><option>Ipiranga</option><option>Itaim Bibi</option><option>Itaim Paulista</option><option>Itaquera</option><option>Jabaquara</option><option>Jaçanã</option><option>Jaguara</option><option>Jaguaré</option><option>Jaraguá</option><option>Jardim América</option><option>Jardim Anália Franco</option><option>Jardim Ângela</option><option>Jardim Europa</option><option>Jardim Helena</option><option>Jardim Marajoara</option><option>Jardim Paulista</option><option>Jardim Paulistano</option><option>Jardim Prudência</option><option>Jardim São Luís</option><option>José Bonifácio</option><option>Lajeado</option><option>Lapa</option><option>Lauzane Paulista</option><option>Liberdade</option><option>Limão</option><option>Mandaqui</option><option>Marsilac</option><option>Mirandópolis</option><option>Moema</option><option>Mooca</option><option>Morumbi</option><option>Panamby</option><option>Parada Inglesa</option><option>Paraíso</option><option>Parelheiros</option><option>Pari</option><option>Parque da Mooca</option><option>Parque do Carmo</option><option>Pedreira</option><option>Penha</option><option>Perdizes</option><option>Perus</option><option>Pinheiros</option><option>Pirituba</option><option>Planalto Paulista</option><option>Pompeia</option><option>Ponte Rasa</option><option>Raposo Tavares</option><option>Real Parque</option><option>República</option><option>Rio Pequeno</option><option>Sacomã</option><option>Santa Cecília</option><option>Santa Teresinha</option><option>Santana</option><option>Santo Amaro</option><option>São Domingos</option><option>São Lucas</option><option>São Mateus</option><option>São Miguel</option><option>São Rafael</option><option>Sapopemba</option><option>Saúde</option><option>Sé</option><option>Socorro</option><option>Sumaré</option><option>Sumarezinho</option><option>Tatuapé</option><option>Tremembé</option><option>Tucuruvi</option><option>Vila Andrade</option><option>Vila Clementino</option><option>Vila Curuçá</option><option>Vila Formosa</option><option>Vila Gomes Cardim</option><option>Vila Guilherme</option><option>Vila Gumercindo</option><option>Vila Jacuí</option><option>Vila Leopoldina</option><option>Vila Madalena</option><option>Vila Maria</option><option>Vila Mariana</option><option>Vila Mascote</option><option>Vila Matilde</option><option>Vila Medeiros</option><option>Vila Monumento</option><option>Vila Nova Conceição</option><option>Vila Olímpia</option><option>Vila Prudente</option><option>Vila Romana</option><option>Vila Sônia</option></select></label>
+        <label>Quartos<select id="dorms" name="dorms"><option value="">Qualquer</option><option>1</option><option>2</option><option>3</option><option>4 ou mais</option></select></label>
+        <label>Valor até (R$)<input id="valor" name="valor" inputmode="numeric"></label>
+        <label class="w">Algo mais importante?<textarea id="obs" name="obs" placeholder="Ex.: perto do metrô, com varanda, aceita financiamento"></textarea></label>
+      </div>
+      <a class="btn or send" id="send" href="https://wa.me/5511914361110" target="_blank" rel="noopener">Enviar minha busca pelo WhatsApp</a>
+      <p class="msg" id="msg" role="alert">Preencha nome e WhatsApp.</p>
+      <p class="note">Ao enviar, o WhatsApp abre com sua busca pronta. É só confirmar o envio.</p>
+    </form>
+  </div>
+</section>
+
+<style>
+.cl{background:var(--or);color:#fff}
+.cl .in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px;padding-top:clamp(40px,5vw,64px);padding-bottom:clamp(40px,5vw,64px)}
+.cl h2{font-size:clamp(30px,4vw,46px);font-weight:500;max-width:20ch}
+.cl .btn{background:#fff;border-color:#fff;color:var(--gr)}
+footer{background:var(--gr);color:#d9d1c8;font-size:14px}
+footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;padding-top:36px;padding-bottom:36px}
+footer b{color:var(--off);font-size:16px}
+footer em{font:italic 500 20px "Cormorant Garamond",serif;color:#e39a68}
+</style>
+<section class="cl">
+  <div class="in">
+    <h2>Pronto para o próximo passo?</h2>
+    <a class="btn" href="contato.html">Entrar em contato</a>
+  </div>
+</section>
+<footer>
+  <div class="in">
+    <div><b>Natália Medeiros Branco</b><br>Corretora de Imóveis · CRECI-SP 340099<br>São Paulo, SP</div>
+    <em>Conectando pessoas a novas possibilidades.</em>
+  </div>
+</footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const brl=n=>'R$ '+Math.round(+n||0).toLocaleString('pt-BR');
+const WA='https://wa.me/5511914361110?text=';
+let all=[];
+document.querySelectorAll('#fv option').forEach(o=>{if(o.value)o.textContent=brl(o.value)});
+const draw=()=>{const b=$('fb').value,t=$('ft').value,q=+$('fq').value||0,v=+$('fv').value||0;
+ const L=all.filter(i=>(!b||i.bairro===b)&&(!t||i.tipo===t)&&(+i.dorms||0)>=q&&(!v||(+i.valor||0)<=v));
+ $('cnt').textContent=all.length?L.length+(L.length===1?' imóvel encontrado':' imóveis encontrados'):'';
+ $('grid').innerHTML=!all.length?'<div class="none"><strong>Vitrine em preparação</strong>Os primeiros imóveis aparecem aqui em breve. Enquanto isso, <a href="#busca">deixe sua busca</a> e receba as oportunidades certas.</div>'
+  :!L.length?'<div class="none"><strong>Nenhum imóvel com esses filtros</strong><a href="#busca">Deixe sua busca</a> e receba opções que combinam com você.</div>'
+  :L.map(i=>{const f=(i.fotos||[])[0],sp=[i.m2?i.m2+' m²':'',i.dorms?i.dorms+(i.dorms==1?' quarto':' quartos'):'',i.vagas?i.vagas+(i.vagas==1?' vaga':' vagas'):''].filter(Boolean).join(' · ');
+   const txt='Olá! Tenho interesse no imóvel '+(i.codigo||'')+' ('+(i.titulo||i.tipo||'')+', '+(i.bairro||'')+').';
+   return'<article class="card"><div class="ph">'+(f&&!/^(https?:|\/\/|javascript:)/i.test(f)?'<img src="'+esc(f)+'" alt="'+esc((i.titulo||i.tipo||'Imóvel')+' em '+(i.bairro||''))+'" loading="lazy">':'')+'</div><div class="bd"><small>'+esc([i.bairro,i.codigo].filter(Boolean).join(' · '))+'</small><h3>'+esc(i.titulo||i.tipo||'Imóvel')+'</h3><div class="sp">'+esc(sp)+'</div><div class="pr">'+(i.valor?esc(brl(i.valor)):'Consulte')+'</div><a class="btn" href="'+WA+encodeURIComponent(txt)+'" target="_blank" rel="noopener">Tenho interesse</a></div></article>'}).join('')};
+const fill=(id,vals)=>{const s=$(id);[...new Set(vals.filter(Boolean))].sort((a,b)=>a.localeCompare(b,'pt-BR')).forEach(x=>{const o=document.createElement('option');o.textContent=x;s.append(o)})};
+fetch('imoveis.json').then(r=>r.json()).then(d=>{all=Array.isArray(d)?d.filter(i=>i&&i.ativo!==false):[];if(all.length){$('flt').hidden=false;fill('fb',all.map(i=>i.bairro));fill('ft',all.map(i=>i.tipo))}draw()}).catch(()=>{all=[];draw()});
+['fb','ft','fq','fv'].forEach(i=>$(i).addEventListener('change',draw));
+const g=id=>$(id).value.trim(),a=$('send'),msg=$('msg');
+const build=()=>{const L=['Olá! Estou procurando um imóvel.','','Nome: '+g('nome'),'WhatsApp: '+g('fone')];
+ [['obj','Objetivo'],['tipo','Tipo'],['bairro','Bairro'],['dorms','Quartos'],['valor','Valor até: R$'],['obs','Observações']].forEach(([k,l])=>{const v=g(k);if(v)L.push((l.endsWith('R$')?l+' ':l+': ')+v)});
+ a.href=WA+encodeURIComponent(L.join('\n'))};
+$('f').addEventListener('input',e=>{e.target.classList.remove('err');build()});
+$('f').addEventListener('change',build);
+$('f').addEventListener('submit',e=>e.preventDefault());
+a.addEventListener('click',e=>{const bad=['nome','fone'].filter(k=>!g(k));['nome','fone'].forEach(k=>$(k).classList.toggle('err',!g(k)));
+ if(bad.length){e.preventDefault();msg.style.display='block';$(bad[0]).focus();return}msg.style.display='none';build()});
+build();
+const b=$('mt'),n=$('nav');
+b.addEventListener('click',()=>{const o=n.classList.toggle('op');b.setAttribute('aria-expanded',o)});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
